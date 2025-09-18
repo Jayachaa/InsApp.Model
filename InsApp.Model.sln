@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsApp.Model", "InsApp.Model\InsApp.Model.csproj", "{23B7152D-5642-4385-8587-1AA0FEEBE56D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsApp.Bussiness", "InsApp.Bussiness\InsApp.Bussiness.csproj", "{2A73EB02-6A11-43CE-8C45-43B52574B202}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InsApp.UI", "InsApp.UI\InsApp.UI.csproj", "{38F6482B-45B9-4763-838B-44135CC46211}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23B7152D-5642-4385-8587-1AA0FEEBE56D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{23B7152D-5642-4385-8587-1AA0FEEBE56D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{23B7152D-5642-4385-8587-1AA0FEEBE56D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{23B7152D-5642-4385-8587-1AA0FEEBE56D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A73EB02-6A11-43CE-8C45-43B52574B202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A73EB02-6A11-43CE-8C45-43B52574B202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A73EB02-6A11-43CE-8C45-43B52574B202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A73EB02-6A11-43CE-8C45-43B52574B202}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38F6482B-45B9-4763-838B-44135CC46211}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38F6482B-45B9-4763-838B-44135CC46211}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38F6482B-45B9-4763-838B-44135CC46211}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38F6482B-45B9-4763-838B-44135CC46211}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
